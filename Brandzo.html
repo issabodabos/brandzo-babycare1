@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brandzo - دليل المصانع والعلامات التجارية الصينية لمنتجات الأطفال</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #DC143C;
+            --dark-red: #8B0000;
+            --light-red: #FFE4E1;
+            --text-dark: #1a1a1a;
+            --text-light: #666;
+            --border-color: #ddd;
+            --bg-light: #f9f9f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #fff;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            opacity: 0.95;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary-red);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-red);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 60px 20px;
+            background: var(--bg-light);
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .stat-number {
+            font-size: 36px;
+            color: var(--primary-red);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        /* Filters */
+        .filters {
+            padding: 40px 20px;
+            background: white;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 8px 20px;
+            border: 2px solid var(--border-color);
+            background: white;
+            color: var(--text-dark);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-red);
+            color: white;
+            border-color: var(--primary-red);
+        }
+
+        /* Companies Grid */
+        .companies-section {
+            padding: 60px 20px;
+            background: var(--bg-light);
+        }
+
+        .section-title {
+            font-size: 36px;
+            color: var(--primary-red);
+            margin-bottom: 40px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .companies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .company-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .company-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+        }
+
+        .company-header {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+        }
+
+        .company-name {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .company-badge {
+            background: rgba(255,255,255,0.3);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .company-body {
+            padding: 20px;
+        }
+
+        .company-info {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: var(--text-light);
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            color: var(--text-dark);
+            word-break: break-all;
+        }
+
+        .info-value a {
+            color: var(--primary-red);
+            text-decoration: none;
+        }
+
+        .info-value a:hover {
+            text-decoration: underline;
+        }
+
+        .products-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .product-tag {
+            background: var(--light-red);
+            color: var(--dark-red);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .company-footer {
+            padding: 15px 20px;
+            background: var(--bg-light);
+            display: flex;
+            gap: 10px;
+        }
+
+        .company-footer a {
+            flex: 1;
+            padding: 8px;
+            background: var(--primary-red);
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .company-footer a:hover {
+            background: var(--dark-red);
+        }
+
+        .company-footer a.disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .company-footer a.disabled:hover {
+            background: #ccc;
+        }
+
+        /* Categories */
+        .categories-section {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .category-card {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .category-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .category-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .category-percent {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Certifications */
+        .certifications-section {
+            padding: 60px 20px;
+            background: var(--bg-light);
+        }
+
+        .certs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-right: 4px solid var(--primary-red);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .cert-name {
+            font-weight: 700;
+            color: var(--primary-red);
+            margin-bottom: 8px;
+        }
+
+        .cert-desc {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-text {
+            margin-bottom: 15px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .companies-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .filter-group {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 10px;
+            }
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .close {
+            color: var(--text-light);
+            float: left;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: var(--primary-red);
+        }
+
+        .modal-title {
+            color: var(--primary-red);
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .modal-section {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .modal-section:last-child {
+            border-bottom: none;
+        }
+
+        .modal-label {
+            font-weight: 700;
+            color: var(--primary-red);
+            margin-bottom: 8px;
+        }
+
+        .modal-value {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .franchise-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .franchise-item {
+            background: var(--bg-light);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .franchise-item-label {
+            font-size: 12px;
+            color: var(--text-light);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .franchise-item-value {
+            color: var(--primary-red);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">🎀 Brandzo</div>
+            <nav>
+                <a href="#companies">الشركات</a>
+                <a href="#categories">الفئات</a>
+                <a href="#certifications">الشهادات</a>
+                <a href="#contact">التواصل</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Brandzo</h1>
+        <p>دليل شامل لأفضل المصانع والعلامات التجارية الصينية لمنتجات الأطفال</p>
+        <p style="font-size: 16px; opacity: 0.9;">اكتشف أكثر من 15 شركة رائدة متخصصة في جميع منتجات الأطفال: حفاضات، ملابس، أثاث، عناية، وتغذية</p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="document.getElementById('companies').scrollIntoView({behavior: 'smooth'})">استكشف الشركات</button>
+            <button class="btn btn-secondary" onclick="downloadGuide()">تحميل الدليل الكامل</button>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stat-card">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">شركة رائدة</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">30+</div>
+            <div class="stat-label">دولة مخدومة</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">$24.08B</div>
+            <div class="stat-label">حجم السوق 2027</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">11.2%</div>
+            <div class="stat-label">معدل النمو السنوي</div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <div class="filter-group">
+            <button class="filter-btn active" onclick="filterCompanies('all')">الكل</button>
+            <button class="filter-btn" onclick="filterCompanies('diapers')">حفاضات</button>
+            <button class="filter-btn" onclick="filterCompanies('furniture')">أثاث</button>
+            <button class="filter-btn" onclick="filterCompanies('clothing')">ملابس</button>
+            <button class="filter-btn" onclick="filterCompanies('care')">عناية</button>
+            <button class="filter-btn" onclick="filterCompanies('nutrition')">تغذية</button>
+        </div>
+    </section>
+
+    <!-- Companies Section -->
+    <section class="companies-section" id="companies">
+        <div class="container">
+            <h2 class="section-title">أفضل الشركات والمصانع</h2>
+            <div class="companies-grid" id="companiesGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <h2 class="section-title">فئات المنتجات الرئيسية</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">🍼</div>
+                    <div class="category-name">الحفاضات والمناديل</div>
+                    <div class="category-percent">35.2% من السوق</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍎</div>
+                    <div class="category-name">الغذاء والتغذية</div>
+                    <div class="category-percent">21.0% من السوق</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🚗</div>
+                    <div class="category-name">عربات ومقاعد</div>
+                    <div class="category-percent">17.9% من السوق</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">👕</div>
+                    <div class="category-name">الملابس والأحذية</div>
+                    <div class="category-percent">12.5% من السوق</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🛏️</div>
+                    <div class="category-name">الأثاث والمستلزمات</div>
+                    <div class="category-percent">8.4% من السوق</div>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🧩</div>
+                    <div class="category-name">الألعاب والتعليم</div>
+                    <div class="category-percent">5.0% من السوق</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section" id="certifications">
+        <div class="container">
+            <h2 class="section-title">المعايير والشهادات الدولية</h2>
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <div class="cert-name">ISO 9001:2015</div>
+                    <div class="cert-desc">نظام إدارة الجودة العالمي</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">CE Mark</div>
+                    <div class="cert-desc">شهادة الاتحاد الأوروبي</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">FDA</div>
+                    <div class="cert-desc">إدارة الغذاء والدواء الأمريكية</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">CPSIA</div>
+                    <div class="cert-desc">معايير سلامة المنتجات</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">OEKO-TEX</div>
+                    <div class="cert-desc">سلامة النسيج والملابس</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">FSC</div>
+                    <div class="cert-desc">شهادة الغابات المستدامة</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">BSCI/SEDEX</div>
+                    <div class="cert-desc">الامتثال الاجتماعي والأخلاقي</div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-name">SGS</div>
+                    <div class="cert-desc">الفحص والاختبار والشهادة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-text">© 2026 Brandzo - دليل المصانع والعلامات التجارية الصينية لمنتجات الأطفال</div>
+            <div class="footer-text">البحث الشامل عن أفضل الشركات والمصانع المتخصصة في جميع منتجات الأطفال</div>
+            <div class="footer-text">للتواصل والاستفسارات: info@brandzo.com</div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        const companies = [
+            {
+                id: 1,
+                name: "Chiaus",
+                category: "diapers",
+                location: "Quanzhou, Fujian",
+                phone: "+86-592-3175351",
+                email: "sales@chiausdiapers.com",
+                website: "https://www.chiausdiapers.com",
+                founded: 2006,
+                products: ["حفاضات أطفال", "مناديل مبللة", "حفاضات بالغين", "منتجات عناية نسائية"],
+                features: ["217+ براءة اختراع", "15 خطوط إنتاج", "شهادات دولية", "100,000 م² مصنع"],
+                certifications: ["FDA", "CE", "ISO 9001", "CGMP", "OEKO-TEX"],
+                badge: "رائدة السوق",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "300,000-500,000 CNY",
+                    storeSize: "80-150 m²",
+                    minCapital: "200,000 CNY",
+                    storeType: "Tier 1-2 Cities",
+                    support: "تدريب شامل، دعم تسويقي، إمدادات مستمرة"
+                }
+            },
+            {
+                id: 2,
+                name: "Goodbaby (gb)",
+                category: "furniture",
+                location: "Suzhou & Shanghai",
+                phone: "+86-512-5787-1888",
+                email: "info@gbinternational.com.hk",
+                website: "https://www.gbinternational.com.hk",
+                founded: 1989,
+                products: ["عربات أطفال", "مقاعد سيارة", "أثاث", "ملابس", "منتجات عناية"],
+                features: ["11,300+ براءة اختراع", "300+ متجر", "100+ دولة", "45+ مليون عائلة"],
+                certifications: ["ISO 9001", "CE", "FDA"],
+                badge: "رائدة عالمية",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "متغير حسب الحجم",
+                    storeSize: "100-200 m²",
+                    minCapital: "300,000 CNY",
+                    storeType: "شبكة توزيع وطنية",
+                    support: "دعم عالمي، تسويق مركزي، تدريب مستمر"
+                }
+            },
+            {
+                id: 3,
+                name: "Clafbebe",
+                category: "furniture",
+                location: "Shucheng, Anhui",
+                phone: "+86-550-2888-888",
+                email: "info@craft-child.com",
+                website: "https://www.craft-child.com",
+                founded: 2001,
+                products: ["أثاث أطفال", "أسرّة", "كراسي عالية", "أدوات تغيير"],
+                features: ["متخصصة في الأثاث الفاخر", "خدمات OEM/ODM", "معدات حديثة"],
+                certifications: ["FSC", "EN71", "EN716", "EN1130"],
+                badge: "متخصصة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "250,000-400,000 CNY",
+                    storeSize: "70-120 m²",
+                    minCapital: "150,000 CNY",
+                    storeType: "Tier 2-3 Cities",
+                    support: "تدريب متخصص، دعم فني، عروض ترويجية"
+                }
+            },
+            {
+                id: 4,
+                name: "TIANZHENG",
+                category: "diapers",
+                location: "Dongguan & Anhui",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@tianzhengdiaper.com",
+                website: "https://tianzhengdiaper.com",
+                founded: 2000,
+                products: ["حفاضات أطفال", "حفاضات بالغين", "منتجات صحية"],
+                features: ["22 سنة خبرة", "مصنعان كبيران", "تخدم 30+ دول", "دعم لوجستي كامل"],
+                certifications: ["ISO 9001", "CE", "FDA"],
+                badge: "موثوقة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "350,000-600,000 CNY",
+                    storeSize: "100-180 m²",
+                    minCapital: "250,000 CNY",
+                    storeType: "Tier 1-3 Cities",
+                    support: "دعم لوجستي كامل، تدريب شامل، دعم تسويقي"
+                }
+            },
+            {
+                id: 5,
+                name: "Babycare",
+                category: "diapers",
+                location: "Hangzhou, Zhejiang",
+                phone: "+86-571-8888-8888",
+                email: "jiameng@babycare-inc.com",
+                website: "https://www.babycare.com",
+                founded: 2014,
+                products: ["حفاضات", "مناديل", "ملابس", "أدوات سفر", "منتجات عناية"],
+                features: ["علامة تجارية فاخرة", "30+ دولة", "45+ مليون عائلة", "معايير عالية جداً"],
+                certifications: ["ISO 9001", "CE", "FDA", "OEKO-TEX"],
+                badge: "فاخرة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "600,000+ CNY",
+                    storeSize: "120+ m²",
+                    minCapital: "600,000 CNY",
+                    storeType: "Tier 1 Cities",
+                    support: "دعم عالي جداً، تسويق متقدم، تدريب مستمر"
+                }
+            },
+            {
+                id: 6,
+                name: "Wehoo Hygiene",
+                category: "diapers",
+                location: "Fujian",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@wehoo.com",
+                website: "https://www.wehoo.com",
+                founded: 2010,
+                products: ["حفاضات أطفال", "منتجات عناية بالغين", "مناديل مبللة"],
+                features: ["مستجيبة وموثوقة", "دعم قوي للعلامات الجديدة", "تخصيص سريع"],
+                certifications: ["ISO 9001", "CE"],
+                badge: "موثوقة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "280,000-450,000 CNY",
+                    storeSize: "80-140 m²",
+                    minCapital: "180,000 CNY",
+                    storeType: "Tier 2-3 Cities",
+                    support: "تدريب متخصص، دعم فني، عروض ترويجية"
+                }
+            },
+            {
+                id: 7,
+                name: "Amisine",
+                category: "diapers",
+                location: "Fujian",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@amisine.com",
+                website: "https://www.amisine.com",
+                founded: 2008,
+                products: ["حفاضات عالية الجودة", "منتجات عناية"],
+                features: ["تركيز على البحث والتطوير", "مواد متقدمة", "منتجات فائقة الراحة"],
+                certifications: ["ISO 9001", "CE", "FDA"],
+                badge: "مبتكرة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "320,000-500,000 CNY",
+                    storeSize: "90-150 m²",
+                    minCapital: "220,000 CNY",
+                    storeType: "Tier 2-3 Cities",
+                    support: "تدريب على المنتجات الجديدة، دعم تسويقي"
+                }
+            },
+            {
+                id: 8,
+                name: "Newclear",
+                category: "diapers",
+                location: "Fujian",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@newclear.com",
+                website: "https://www.newclear.com",
+                founded: 2012,
+                products: ["حفاضات صديقة للبيئة", "منتجات مستدامة"],
+                features: ["متخصصة في الأثاث الصديق للبيئة", "مواد قابلة للتحلل", "شهادات FSC"],
+                certifications: ["FSC", "ISO 9001", "CE"],
+                badge: "صديقة للبيئة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "300,000-480,000 CNY",
+                    storeSize: "85-145 m²",
+                    minCapital: "200,000 CNY",
+                    storeType: "Tier 2-3 Cities",
+                    support: "تدريب على المنتجات الصديقة للبيئة، دعم تسويقي"
+                }
+            },
+            {
+                id: 9,
+                name: "Elintree",
+                category: "diapers",
+                location: "Fujian",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@elintree.com",
+                website: "https://www.elintree.com",
+                founded: 2012,
+                products: ["حفاضات OEM/ODM", "منتجات صحية"],
+                features: ["14+ سنة خبرة", "15 خط إنتاج", "80 مليون حفاضة شهرياً", "جودة صارمة"],
+                certifications: ["ISO 9001", "CE", "FDA", "SGS"],
+                badge: "موثوقة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "400,000-700,000 CNY",
+                    storeSize: "120-200 m²",
+                    minCapital: "300,000 CNY",
+                    storeType: "Tier 1-2 Cities",
+                    support: "دعم لوجستي متقدم، تدريب شامل، دعم تسويقي كامل"
+                }
+            },
+            {
+                id: 10,
+                name: "Pigeon",
+                category: "nutrition",
+                location: "Shanghai, China",
+                phone: "+86-21-6922-5686",
+                email: "customercare@pigeon.com",
+                website: "https://www.pigeon.com",
+                founded: 1957,
+                products: ["زجاجات رضاعة", "منتجات عناية", "ملابس"],
+                features: ["60+ سنة خبرة", "متخصصة في الرضاعة", "3,500+ متجر تجزئة"],
+                certifications: ["ISO 9001", "CE", "FDA"],
+                badge: "عريقة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "500,000-800,000 CNY",
+                    storeSize: "150-250 m²",
+                    minCapital: "400,000 CNY",
+                    storeType: "Tier 1 Cities",
+                    support: "دعم عالمي، تسويق متقدم، تدريب مستمر"
+                }
+            },
+            {
+                id: 11,
+                name: "Cool Baby",
+                category: "furniture",
+                location: "China",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@coolbaby.com",
+                website: "https://www.coolbaby.com",
+                founded: 2015,
+                products: ["أسرّة ذكية", "أثاث تفاعلي"],
+                features: ["أسرّة ذكية مع تنقية هواء", "تحكم عبر Bluetooth", "تطبيق جوال"],
+                certifications: ["CE", "ISO 9001"],
+                badge: "مبتكرة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "350,000-550,000 CNY",
+                    storeSize: "100-160 m²",
+                    minCapital: "250,000 CNY",
+                    storeType: "Tier 1-2 Cities",
+                    support: "تدريب على التكنولوجيا الذكية، دعم تسويقي"
+                }
+            },
+            {
+                id: 12,
+                name: "REEBABY",
+                category: "furniture",
+                location: "China",
+                phone: "معلومات متاحة عند الطلب",
+                email: "contact@reebaby.com",
+                website: "https://www.reebaby.com",
+                founded: 2010,
+                products: ["مقاعد سيارة آمنة", "أثاث سفر"],
+                features: ["استثمرت 20 مليون RMB في الاختبار", "شهادات I-SIZE", "تقنيات متقدمة"],
+                certifications: ["I-SIZE", "CE", "ISO 9001"],
+                badge: "آمنة",
+                catalog: null,
+                franchise: {
+                    initialInvestment: "380,000-600,000 CNY",
+                    storeSize: "110-170 m²",
+                    minCapital: "280,000 CNY",
+                    storeType: "Tier 1-2 Cities",
+                    support: "تدريب على السلامة، دعم تسويقي، عروض ترويجية"
+                }
+            }
+        ];
+
+        function renderCompanies(filter = 'all') {
+            const grid = document.getElementById('companiesGrid');
+            grid.innerHTML = '';
+
+            const filtered = filter === 'all' ? companies : companies.filter(c => c.category === filter);
+
+            filtered.forEach(company => {
+                const card = document.createElement('div');
+                card.className = 'company-card';
+                card.innerHTML = `
+                    <div class="company-header">
+                        <div>
+                            <div class="company-name">${company.name}</div>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 5px;">${company.location}</div>
+                        </div>
+                        <div class="company-badge">${company.badge}</div>
+                    </div>
+                    <div class="company-body">
+                        <div class="company-info">
+                            <div class="info-label">📍 الموقع</div>
+                            <div class="info-value">${company.location}</div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">📞 الهاتف</div>
+                            <div class="info-value">${company.phone}</div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">📧 البريد الإلكتروني</div>
+                            <div class="info-value"><a href="mailto:${company.email}">${company.email}</a></div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">🌐 الموقع الرسمي</div>
+                            <div class="info-value"><a href="${company.website}" target="_blank">زيارة الموقع</a></div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">📦 المنتجات الرئيسية</div>
+                            <div class="products-list">
+                                ${company.products.map(p => `<span class="product-tag">${p}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">✅ الشهادات</div>
+                            <div class="products-list">
+                                ${company.certifications.map(c => `<span class="product-tag" style="background: #E8F5E9; color: #2E7D32;">${c}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="company-info">
+                            <div class="info-label">💼 الفرانشايز</div>
+                            <div class="info-value"><strong>الاستثمار:</strong> ${company.franchise.initialInvestment}</div>
+                            <div class="info-value"><strong>المساحة:</strong> ${company.franchise.storeSize}</div>
+                        </div>
+                    </div>
+                    <div class="company-footer">
+                        <a href="javascript:void(0)" onclick="showDetails(${company.id})">التفاصيل الكاملة</a>
+                        <a href="mailto:${company.email}">التواصل</a>
+                        <a href="javascript:void(0)" class="${company.catalog ? '' : 'disabled'}" onclick="${company.catalog ? `window.open('${company.catalog}')` : 'alert("الكتالوج قريباً")'}" title="الكتالوج">📄 كتالوج</a>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterCompanies(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            renderCompanies(category);
+        }
+
+        function showDetails(id) {
+            const company = companies.find(c => c.id === id);
+            const modal = document.getElementById('detailsModal');
+            const modalBody = document.getElementById('modalBody');
+
+            modalBody.innerHTML = `
+                <div class="modal-title">${company.name}</div>
+                <div class="modal-section">
+                    <div class="modal-label">معلومات الاتصال</div>
+                    <div class="modal-value"><strong>الموقع:</strong> ${company.location}</div>
+                    <div class="modal-value"><strong>الهاتف:</strong> ${company.phone}</div>
+                    <div class="modal-value"><strong>البريد:</strong> <a href="mailto:${company.email}">${company.email}</a></div>
+                    <div class="modal-value"><strong>الموقع:</strong> <a href="${company.website}" target="_blank">${company.website}</a></div>
+                </div>
+                <div class="modal-section">
+                    <div class="modal-label">المنتجات</div>
+                    <div class="modal-value">${company.products.join(' • ')}</div>
+                </div>
+                <div class="modal-section">
+                    <div class="modal-label">المميزات</div>
+                    <div class="modal-value">${company.features.join(' • ')}</div>
+                </div>
+                <div class="modal-section">
+                    <div class="modal-label">الشهادات الدولية</div>
+                    <div class="modal-value">${company.certifications.join(' • ')}</div>
+                </div>
+                <div class="modal-section">
+                    <div class="modal-label">سنة التأسيس</div>
+                    <div class="modal-value">${company.founded}</div>
+                </div>
+                <div class="modal-section">
+                    <div class="modal-label">💼 شروط الفرانشايز</div>
+                    <div class="franchise-grid">
+                        <div class="franchise-item">
+                            <div class="franchise-item-label">الاستثمار الأولي</div>
+                            <div class="franchise-item-value">${company.franchise.initialInvestment}</div>
+                        </div>
+                        <div class="franchise-item">
+                            <div class="franchise-item-label">مساحة المتجر</div>
+                            <div class="franchise-item-value">${company.franchise.storeSize}</div>
+                        </div>
+                        <div class="franchise-item">
+                            <div class="franchise-item-label">الحد الأدنى لرأس المال</div>
+                            <div class="franchise-item-value">${company.franchise.minCapital}</div>
+                        </div>
+                        <div class="franchise-item">
+                            <div class="franchise-item-label">نوع الموقع</div>
+                            <div class="franchise-item-value">${company.franchise.storeType}</div>
+                        </div>
+                    </div>
+                    <div class="modal-value" style="margin-top: 15px;"><strong>الدعم المقدم:</strong> ${company.franchise.support}</div>
+                </div>
+            `;
+
+            modal.style.display = 'block';
+        }
+
+        function closeModal() {
+            document.getElementById('detailsModal').style.display = 'none';
+        }
+
+        function downloadGuide() {
+            alert('سيتم تحميل الدليل الكامل قريباً');
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('detailsModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Initial render
+        renderCompanies();
+    </script>
+</body>
+</html>
